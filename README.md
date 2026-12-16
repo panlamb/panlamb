@@ -1,16 +1,21 @@
-## Hi there 👋
+# Panos Lambrakis
+Motion designer & AI video creator · Athens, Greece
 
-<!--
-**panlamb/panlamb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[![Watch the showreel](showreel.jpg)](https://panlamb.github.io/portfolio)
 
-Here are some ideas to get you started:
+I make explainers, infographics and cinematic micro-videos for brands and agencies.
+Handcrafted look, AI-driven pipeline. 8+ years across agency and independent work.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I do
+- Explainer & educational video
+- Data-driven infographics and motion graphics
+- Cinematic micro-videos for brand storytelling
+- Code-generated video experiments
+
+### Tools
+After Effects · Illustrator · Kling · VEO · Seedance · Seedream · Nano Banana · GPT Image
+
+### Contact
+[Portfolio](https://panlamb.github.io/portfolio) ·
+[LinkedIn](https://www.linkedin.com/in/panos-lambrakis/) ·
+[panos.lambrakis@gmail.com](mailto:panos.lambrakis@gmail.com)
