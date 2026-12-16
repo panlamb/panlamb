@@ -1,7 +1,7 @@
 # Panos Lambrakis
 Motion designer & AI video creator · Athens, Greece
 
-**[▶ Watch the showreel](https://panlamb.github.io/portfolio)**
+[![Watch the showreel](https://panlamb.github.io/portfolio/og-image.jpg)](https://panlamb.github.io/portfolio)
 
 I make explainers, infographics and cinematic micro-videos for brands and agencies.
 Handcrafted look, AI-driven pipeline. 8+ years across agency and independent work.
